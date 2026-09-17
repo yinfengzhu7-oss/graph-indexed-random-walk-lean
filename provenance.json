@@ -217,5 +217,7 @@
       "path": "Audit.lean",
       "sha256": "7ea858788948da830f3500568bf49ce400ba3766ae212533a31c5be347b5d9af"
     }
-  ]
+  ],
+  "manuscript_path": "paper/GraphIndexedRandomWalk.pdf",
+  "manuscript_matches_verified_version": true
 }

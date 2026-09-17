@@ -67,6 +67,12 @@ def main():
         sources = [ROOT / "GIRW.lean", *modules, ROOT / "Audit.lean",
                    ROOT / "lakefile.toml", ROOT / "lean-toolchain",
                    ROOT / "lake-manifest.json", ROOT / "verify.py"]
+        manuscript = ROOT / "paper" / "GraphIndexedRandomWalk.pdf"
+        manuscript_present = manuscript.is_file()
+        if manuscript_present:
+            require(digest(manuscript) == MANUSCRIPT_SHA256,
+                    "Manuscript PDF differs from the version used for the formalization")
+            sources.append(manuscript)
         aggregate = (ROOT / "GIRW.lean").read_text(encoding="utf-8")
         for module in modules:
             require(re.search(r"^import GIRW\." + re.escape(module.stem) + r"\s*$", aggregate, re.M),
@@ -124,7 +130,10 @@ def main():
             "whole_paper_verified": True, "bhm_theorem_proved": True,
             "lnr_theorem_proved": True, "lnr_strict_theorem_proved": True,
             "main_proofs": MAIN_PROOFS, "manuscript_sha256": MANUSCRIPT_SHA256,
-            "manuscript_hash_origin": "Identifier of the supplied manuscript; PDF not required or bundled.",
+            "manuscript_path": manuscript.relative_to(ROOT).as_posix() if manuscript_present else None,
+            "manuscript_file_checked": manuscript_present,
+            "manuscript_hash_origin": "Identifier of the supplied manuscript; when present, "
+                                      "the included PDF is checked against this hash.",
             "note": "Exact main targets and all imported GIRW declarations passed the axiom audit. "
                     "Equivalent proof routes are documented in FORMAL_COVERAGE_REVIEW.md."
         })

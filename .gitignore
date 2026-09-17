@@ -21,9 +21,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# The proof repository does not bundle the manuscript.
+# Keep only the explicitly included manuscript PDF.
 /source/
 *.pdf
+!/paper/GraphIndexedRandomWalk.pdf
 
 # Retain the concise verification evidence, not the verbose build output.
 /verification/build.log

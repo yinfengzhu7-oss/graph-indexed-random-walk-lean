@@ -1,6 +1,6 @@
 # Graph-indexed random walks in Lean 4
 
-A Lean 4 + mathlib formalization of the BHM expectation inequality, the LNR expectation inequality, and strictness of LNR for graphs containing a cycle, as stated in `GraphIndexedRandomWalk.pdf`.
+A Lean 4 + mathlib formalization of the BHM expectation inequality, the LNR expectation inequality, and strictness of LNR for graphs containing a cycle, as stated in the [included manuscript (PDF)](paper/GraphIndexedRandomWalk.pdf).
 
 | Result | Specification | Proof |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ For a build, axiom audit, dependency-revision check, and source-hash report in o
 python verify.py
 ```
 
-On systems where Python is named `python3`, use `python3 verify.py`. The script uses `lake` on PATH; an explicit executable can be supplied with `--lake`. It writes results to `verification/verification.json` and `verification/axioms.log`. The manuscript PDF is not needed to compile or audit any theorem.
+On systems where Python is named `python3`, use `python3 verify.py`. The script uses `lake` on PATH; an explicit executable can be supplied with `--lake`. It writes results to `verification/verification.json` and `verification/axioms.log`. When the manuscript PDF is present, the script also checks its hash against the verified version. The PDF is not needed to compile or audit any theorem.
 
 ## Verification scope
 
@@ -38,7 +38,7 @@ There are 51 proof modules and 697 explicitly written theorem/lemma declarations
 
 ## Provenance
 
-The formalization was developed independently from the supplied 16-page manuscript and general mathlib dependencies. No other materials in the original research repository were used. The manuscript is not bundled; its SHA-256 is:
+The formalization was developed independently from the supplied 16-page manuscript and general mathlib dependencies. No other materials in the original research repository were used. The manuscript is included at [paper/GraphIndexedRandomWalk.pdf](paper/GraphIndexedRandomWalk.pdf). This copy is byte-for-byte identical to the version used for the formalization; its SHA-256 is:
 
 ```text
 02f66497dfd9e0510d542dc5605020a96652b8ffcb5e64214d436f3fc46a01e1
