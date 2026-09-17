@@ -1,0 +1,30 @@
+# Dependencies and compiler output are reproducible from the pinned manifest.
+/.lake/
+/lake-packages/
+/lake-manifest.override.json
+/toolchain/
+/vendor/
+/cache/
+*.olean
+*.ilean
+*.trace
+*.zip
+*.tar.gz
+*.ltar
+
+# Local interpreter/editor files.
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# The proof repository does not bundle the manuscript.
+/source/
+*.pdf
+
+# Retain the concise verification evidence, not the verbose build output.
+/verification/build.log
+/verification/toolchain.log

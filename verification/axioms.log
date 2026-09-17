@@ -1,0 +1,8 @@
+GIRW_AXIOM_AUDIT_OK declarations=1927 theorem_constants=1626
+GIRW.bhm_verified : GIRW.BHMExpectationStatement
+GIRW.lnr_verified : GIRW.LNRExpectationStatement
+GIRW.lnr_strict_verified : GIRW.LNRStrictStatement
+'GIRW.bhm_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GIRW.lnr_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GIRW.lnr_strict_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+GIRW_MAIN_THEOREMS_CHECKED

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the exact bytes covered by the proof provenance hashes.
+*.lean -text
+lean-toolchain -text

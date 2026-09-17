@@ -1,0 +1,221 @@
+{
+  "description": "Proof sources copied byte-for-byte from the independently verified formalization; release configuration and verifier are portable replacements. The original build record is not a build record for this release configuration.",
+  "original_verification_utc": "2026-09-16T11:23:22.952229+00:00",
+  "manuscript_sha256": "02f66497dfd9e0510d542dc5605020a96652b8ffcb5e64214d436f3fc46a01e1",
+  "lean_version": "4.34.0",
+  "mathlib_commit": "5ed2965256430c3649e86755f9576b54eca72435",
+  "proof_sources": [
+    {
+      "path": "GIRW/ActualCycleSurplus.lean",
+      "sha256": "19c9c1fd4f1f96c08b2c2134f56b5a889e73878ad0d2e019f6d88b29806fc75f"
+    },
+    {
+      "path": "GIRW/BHMInduction.lean",
+      "sha256": "b79715735099bb6ad1065ac99d977e61c12925fcd06a36983d864b6e6ecac195"
+    },
+    {
+      "path": "GIRW/BinaryCounting.lean",
+      "sha256": "62522671686365d7e78942e5af553af3b72534a476acdc5a92bbf0a77e8fde50"
+    },
+    {
+      "path": "GIRW/BinomialBalancing.lean",
+      "sha256": "6e8a40f68deb762631e9fe82c20330e8c5593a0d8f8a75f2c6e54cd85868a07c"
+    },
+    {
+      "path": "GIRW/CommonNeighbourReflection.lean",
+      "sha256": "55d275e6537754af6bfae0e909954b2f7494d5af74193371c120954c97b9e9b9"
+    },
+    {
+      "path": "GIRW/CycleArithmetic.lean",
+      "sha256": "27a1ae0913f0085abac587a5bb77113ed7309ca4ef765b82e837c24061057a0a"
+    },
+    {
+      "path": "GIRW/CycleBoundary.lean",
+      "sha256": "ad784b28fe95605a20e5ec72b332287b74504743e1f5f4cfc7082aa5a3395492"
+    },
+    {
+      "path": "GIRW/CycleEventPredicates.lean",
+      "sha256": "7c9c78c3a394b8f39038b79c532c28ceef03890db6695054f053c6aafc86ddf9"
+    },
+    {
+      "path": "GIRW/CycleGraphRank.lean",
+      "sha256": "e3a92eaac66f4d7bbea116e79ee09a0d1885a2abd1f61ef9ae9cdc2f03e4d52b"
+    },
+    {
+      "path": "GIRW/CycleMarginalProbability.lean",
+      "sha256": "fe8841754bd2d0f683b00eed4022aa3087b2959bd8ed549de2eb227bf25253ee"
+    },
+    {
+      "path": "GIRW/CycleRankSurplus.lean",
+      "sha256": "56ce8cba9d2c3dee64955a0e72a9575f152b60a85e42629de130c4d7305894ca"
+    },
+    {
+      "path": "GIRW/CycleSelection.lean",
+      "sha256": "da1eb993bd224955f9c6ebc9c2869a81e1d252b90925d7981500611fefc02a34"
+    },
+    {
+      "path": "GIRW/Decimation.lean",
+      "sha256": "22f2b79f608fa3d5727d5d16f9dcc0cea7aaf06d17c3a2ad3fbf85613988cd2f"
+    },
+    {
+      "path": "GIRW/DecimationComparison.lean",
+      "sha256": "d7d407921bce8f55113bbd26f94260b8c739a897e06bb63dcc9a3ebdb7527e90"
+    },
+    {
+      "path": "GIRW/DecimationExpectation.lean",
+      "sha256": "696def20297144091b0c1b6218b26c22816e1ba441b3a3cb50b3e08d409edc18"
+    },
+    {
+      "path": "GIRW/DecimationForest.lean",
+      "sha256": "9dae6f7a7da0a957621ba45ea6b1a9eef08c2b4be13ee386c1feed42edb02a04"
+    },
+    {
+      "path": "GIRW/DecimationMarginal.lean",
+      "sha256": "3e58cd26e0821289a401cd5edde5dbb22eb6a928e2c013139b7d1258f9529889"
+    },
+    {
+      "path": "GIRW/DecimationReroot.lean",
+      "sha256": "1547317f1b627a2f8db8c36f1c5e15226cd15130a1f96301cbfb3ba6a31689a9"
+    },
+    {
+      "path": "GIRW/EvenCycleSurplus.lean",
+      "sha256": "f2f7bd4c5fa3ce51a35835c88d2bf2fcb009edda809d66c00b021fa33d3ce3a9"
+    },
+    {
+      "path": "GIRW/FiniteComparison.lean",
+      "sha256": "5426466cf42ce7a48606408b4f840ece6ca2465d38b4207c96a1212cff9f2399"
+    },
+    {
+      "path": "GIRW/FixedForestExtension.lean",
+      "sha256": "f18436254a25fc4f869a1aaa5aa219f46b4e000e6691dc70d6f87156d934cf7c"
+    },
+    {
+      "path": "GIRW/FourierBoundary.lean",
+      "sha256": "a1dc47a9768cb0a61910f4247c309edc3b563b4a15abef3326dc677d12719431"
+    },
+    {
+      "path": "GIRW/GeneralRankSurplus.lean",
+      "sha256": "b8f910ad54fe99722f2402de4b4bfa32eef5b6807e8dcf4b87b6c4dabfedc52d"
+    },
+    {
+      "path": "GIRW/GraphicRank.lean",
+      "sha256": "93e61785f8689987142b7e52ef788c302e64d05a23cb5db876f05afabbf1521b"
+    },
+    {
+      "path": "GIRW/GraphModel.lean",
+      "sha256": "fc656f80543226ba90f4c19766b33fe095666e777d627be6eafb36f3c08a28e9"
+    },
+    {
+      "path": "GIRW/HeightBasics.lean",
+      "sha256": "3b089290cb1beb63165d5a62f8046c6b84dfaa1c75f36c83e24967d98496fdbc"
+    },
+    {
+      "path": "GIRW/LazyForestRank.lean",
+      "sha256": "7868cc5d44ad969f2bb361254aa4ae83f6c7bafd145f6e9322be6b7cc20a5796"
+    },
+    {
+      "path": "GIRW/LazyPath.lean",
+      "sha256": "ac108807c83f1e565d1b46bab77d5d32aab07ed0d5fd67820e2f09ed635b0d38"
+    },
+    {
+      "path": "GIRW/LazyPathMean.lean",
+      "sha256": "f31269c35414fabee14648527fc77c912bce07688b651e5a1a914a0dffcc7978"
+    },
+    {
+      "path": "GIRW/LeafTreeDeficit.lean",
+      "sha256": "ad6ac6de42949b9a4df0f55ea63a0f4ab152207757235a2760e261e90acff0a3"
+    },
+    {
+      "path": "GIRW/LNR.lean",
+      "sha256": "ec9efa49d1255d70f0e743f75d583a7b644b8b886e2a13570a03f00547800fac"
+    },
+    {
+      "path": "GIRW/Main.lean",
+      "sha256": "f841cbf2643bcc93d7a6c9279a18bf3b644e4f4c9b93df4e3ff48d2dd8664a4c"
+    },
+    {
+      "path": "GIRW/PartialZeroProbability.lean",
+      "sha256": "2792ce79e68bcb1f42d355a05f2eef0db535ec403e49bd7e67fcb846624e8f4d"
+    },
+    {
+      "path": "GIRW/PathCounting.lean",
+      "sha256": "0bce0fae406c3dfa196934f904aba9ae86d043e6397c143130176301c0661f3d"
+    },
+    {
+      "path": "GIRW/PathEnvelope.lean",
+      "sha256": "386a9c30c7df05d959d01fff92824df9b950f9ae415c82f53ca17008db2cfb5e"
+    },
+    {
+      "path": "GIRW/PathEnvelopeBounds.lean",
+      "sha256": "44586a1959c24b731a7a8e065e24f0fe7e4fabff62fc60056d8f1529de3dfbcc"
+    },
+    {
+      "path": "GIRW/PathRange.lean",
+      "sha256": "90076c522508acd248d24a7c75bc1972d410ee28521bb928b4c542b6d99a36cc"
+    },
+    {
+      "path": "GIRW/PathWalk.lean",
+      "sha256": "3dca69b5a86a07d4feedea7153d0f7a932cf1e7416ebad76f57efb805f04ff87"
+    },
+    {
+      "path": "GIRW/ProbabilityBounds.lean",
+      "sha256": "5145ac22cf86f222cb596fd01f23f671cc97d856e78b92c3cdc58d55da75649d"
+    },
+    {
+      "path": "GIRW/RangeTransport.lean",
+      "sha256": "a47dc45a364bc6d0c289c7143aad03faf70337be5a5f9cf605be2da07b871d6e"
+    },
+    {
+      "path": "GIRW/StandardContraction.lean",
+      "sha256": "3456d239c996185742a1d580e61074687f17113dcab438a13035067f44eb9f74"
+    },
+    {
+      "path": "GIRW/TreeColor.lean",
+      "sha256": "0d79ed94e2e568a8d9ddd288b0e8cec95bfc8e91287e2910a83fb270bc435c47"
+    },
+    {
+      "path": "GIRW/TreeComponentMean.lean",
+      "sha256": "aa368b2053402866c50d51b3083a054eb4ee9c6941e56641613d7be177c6b118"
+    },
+    {
+      "path": "GIRW/TreeDecimation.lean",
+      "sha256": "62e2d4dd56cf41f1cb0c6df362818c2de09b181c1729953bd17b600cfd727b7f"
+    },
+    {
+      "path": "GIRW/TreeIncrements.lean",
+      "sha256": "ecc03863ff98b0cb7336bbc51ef39bf5a2fa261198a0ba919013b87a3fc2813e"
+    },
+    {
+      "path": "GIRW/TreeLNR.lean",
+      "sha256": "27a68651f2aa62b16c891e7bab34616738ef01625a0b2dca1607fbb220feeadc"
+    },
+    {
+      "path": "GIRW/TreeProductMean.lean",
+      "sha256": "3a563766062e61bb3ba01d8e40d984ef57d99c036c0356227d3d6a5800239d9b"
+    },
+    {
+      "path": "GIRW/TwoConnectedRankSurplus.lean",
+      "sha256": "e52419d3ff0bdd43c56c16e24dfd905c4727917b935f7df3f77c4e9e8a8345d0"
+    },
+    {
+      "path": "GIRW/VertexSeparation.lean",
+      "sha256": "c6145e1e74de99831db78353e80567258d69edb283b14343aebe4c2651d026d1"
+    },
+    {
+      "path": "GIRW/ZeroConditioning.lean",
+      "sha256": "a18265eae907e9f37df3fc4abde16595a43713720abf810ba903bd99702c81e9"
+    },
+    {
+      "path": "GIRW/ZeroContraction.lean",
+      "sha256": "d07cc9777aa1aa3472c03e6bbf7cfd2377275bf50c8c4003869d7dab2508d7b2"
+    },
+    {
+      "path": "GIRW.lean",
+      "sha256": "97db2e799303f0f017a379b02943792f534dafaf2be1d0873a40d2a113e6e26d"
+    },
+    {
+      "path": "Audit.lean",
+      "sha256": "7ea858788948da830f3500568bf49ce400ba3766ae212533a31c5be347b5d9af"
+    }
+  ]
+}
